@@ -11,7 +11,7 @@
 | 5 | **Evidencias** del despliegue y de una tarea de Pub/Sub a la función | [`docs/entrega5/evidencias/`](docs/entrega5/evidencias/README.md) |
 | 6 | **Decisión de arquitectura** | [ADR-0021](arquitectura/adr/0021-insignias-en-una-cloud-run-function.md) |
 | 7 | **Release** | Tag [`entrega-5`](../../tree/entrega-5) |
-| 8 | **Video de sustentación** | Pendiente |
+| 8 | **Video de sustentación** | [youtu.be/Y-oWHHVoWEQ](https://youtu.be/Y-oWHHVoWEQ) |
 
 ## Entregables de la Entrega 4
 
