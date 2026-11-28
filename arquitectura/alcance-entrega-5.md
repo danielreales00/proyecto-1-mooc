@@ -151,3 +151,24 @@ Salieron al aplicar el 21 de noviembre y ya están corregidos en
 | Con Cloud SQL encendiéndose en el mismo `apply`, el backend y los workers fallaban la sonda de arranque | Los servicios y los trabajos dependen de `module.cloudsql` |
 | Una revisión fallida no se reintenta y Terraform no ve diferencias | Etiqueta `version` en la plantilla de cada servicio |
 | El número de proyecto se leía durante el `apply` por depender de APIs nuevas, y cuatro permisos se reemplazaban | Las APIs nuevas se aplican primero, con `-target`. Se documenta en la guía |
+
+## Estado al cerrar
+
+El video se grabó el 27 de noviembre. En el bloque 3 el tiempo máximo de la
+función pasó de 60 a 90 s con `plan` y `apply`, como demostración.
+
+El 28 de noviembre la cuenta de facturación del proyecto, la de educación,
+apareció cerrada y la facturación del proyecto desactivada. Google detuvo los
+servicios que cobran y no permite leer ni cambiar el proyecto, así que el
+apagado ordenado con Terraform no se pudo aplicar.
+
+| Dónde | Función | Entorno |
+| --- | --- | --- |
+| `terraform.tfvars` en el repositorio | 60 s | Apagado |
+| La nube, congelada sin facturación | 90 s | Encendido, detenido por Google |
+
+La diferencia se corrige sola: al reactivar la facturación, un `plan` y un
+`apply` del entorno `entrega5` devuelven la función a 60 s y apagan la base, la
+cola y la NAT. Si la facturación sigue desactivada mucho tiempo, Google puede
+borrar recursos. El código, el Terraform y la evidencia de la entrega están en
+el repositorio y no dependen de que el entorno exista.
