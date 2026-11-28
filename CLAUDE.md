@@ -151,6 +151,11 @@ Terraform es `infra/environments/entrega5`, que heredó el estado de
 porque Cloud Run functions exige un punto en la ruta. `make prueba-funcion`
 prueba la función en local con el emulador de Pub/Sub.
 
+**El proyecto de GCP `mooc-509602` se cerró el 28 de noviembre de 2026** y se
+borra a los 30 días, estado de Terraform incluido. Las URL de Cloud Run de los
+informes ya no responden. Un despliegue nuevo necesita otro proyecto, desde
+cero, con la guía `docs/entrega5/despliegue.md`.
+
 En entregas siguientes: frontend y despliegue en **GCP**. Las decisiones de hoy
 se toman sin amarrarse al proveedor; el mapeo previsto está en
 `arquitectura/disenos/ruta-a-gcp.md`.

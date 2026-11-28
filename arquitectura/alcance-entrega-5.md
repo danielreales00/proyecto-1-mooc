@@ -167,8 +167,12 @@ apagado ordenado con Terraform no se pudo aplicar.
 | `terraform.tfvars` en el repositorio | 60 s | Apagado |
 | La nube, congelada sin facturación | 90 s | Encendido, detenido por Google |
 
-La diferencia se corrige sola: al reactivar la facturación, un `plan` y un
-`apply` del entorno `entrega5` devuelven la función a 60 s y apagan la base, la
-cola y la NAT. Si la facturación sigue desactivada mucho tiempo, Google puede
-borrar recursos. El código, el Terraform y la evidencia de la entrega están en
-el repositorio y no dependen de que el entorno exista.
+El mismo 28 de noviembre se cerró el proyecto `mooc-509602`, que quedó en
+`DELETE_REQUESTED`. Google lo borra para siempre a los 30 días, con la base,
+los buckets, las imágenes y el estado de Terraform. Hasta entonces se puede
+restaurar desde IAM y administración, en «Recursos pendientes de eliminación».
+
+El código, el Terraform, la guía, la evidencia y el video no dependen de ese
+proyecto. Para volver a desplegar hace falta un proyecto nuevo, siguiendo la
+sección «Desde un proyecto vacío» de `docs/entrega5/despliegue.md`, con otro
+`project_id` y otro bucket del estado.

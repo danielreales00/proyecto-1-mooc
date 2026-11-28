@@ -11,6 +11,10 @@ se hace fuera de Terraform es lo que Terraform no puede hacer por sí mismo:
 crear el proyecto, enlazar su facturación, crear el bucket de su propio estado
 y construir las imágenes.
 
+> **El proyecto `mooc-509602` se cerró el 28 de noviembre de 2026**, después de
+> grabar el video, y se borra a los 30 días. Para volver a desplegar se sigue
+> la sección «Desde un proyecto vacío» con un proyecto nuevo.
+
 ## 1. Requisitos
 
 | Qué | Cómo |
